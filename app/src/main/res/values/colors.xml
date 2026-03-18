@@ -1,0 +1,12 @@
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <color name="liveTVBG">#4D970C10</color>
+    <color name="LiveListBG">#990D5088</color>
+    <color name="blackWithOpacity">#80000000</color>
+    <color name="darkGray">#B3505050</color>
+    <color name="dark_grey">#333333</color>
+    <color name="light_grey">#555555</color>
+</resources>

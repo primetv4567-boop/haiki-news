@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Haiti News Channel</string>
+
+    <string name="common_error">There is some error, please try again later!</string>
+    <string name="press_ok_for_full_screen">Press \'OK\' to full screen</string>
+    <string name="press_ok_for_subscribe">Press \'OK\' to Subscribe</string>
+    <string name="content_will_be_available_soon">Content will be available soon</string>
+    <string name="for_support_contact">Contact Us 1–888–927–4504</string>
+    <string name="website_url_to_show">https://haitinewstv.com</string>
+    <string name="paid_message">Please Subscribe to watch all channels.</string>
+    <string name="subscribe_button_text">Subscribe</string>
+    <string name="cancel_button_text">Cancel</string>
+    <string name="select_plan_dialog_title">Please select the plan</string>
+
+
+    <string name="monthly_plan_title">Monthly Subscription</string>
+    <string name="monthly_plan_description">Most Popular Subscription plan.</string>
+    <string name="monthly_plan_price">$12/Monthly</string>
+
+    <string name="yearly_plan_title">Yearly Subscription</string>
+    <string name="yearly_plan_description">The savings plan where you save $24 a year.</string>
+    <string name="yearly_plan_price">$120/Yearly</string>
+
+    <string name="subscription_message">You have subscribed successfully. Now you can watch all channels.</string>
+</resources>

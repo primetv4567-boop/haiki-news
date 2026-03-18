@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.Haiti" parent="@style/Theme.Leanback" />
+</resources>
